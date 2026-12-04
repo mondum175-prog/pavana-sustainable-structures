@@ -1,0 +1,38 @@
+{
+  "status": "pass",
+  "dataset": "structures.parquet",
+  "sha256": "eb5b074eaf3cbea205dc9dabaee57d62485a4a271ea6f527d7fe1397fd61e2c2",
+  "manifest_checked": true,
+  "cases": 65536,
+  "unique_case_keys": 65536,
+  "feasible_cases": 39994,
+  "infeasible_cases": 25542,
+  "unique_feasible_cross_sections_with_material": 35826,
+  "unique_feasible_cross_sections_with_material_ignoring_rotation": 34287,
+  "unique_feasible_geometries_without_material": 39992,
+  "unique_feasible_span_section_material_configurations": 39993,
+  "case_count_with_feasible_6061_baseline": 39576,
+  "case_count_lighter_than_6061_baseline": 13388,
+  "unique_case_inputs": {
+    "support": 2,
+    "span_mm": 2451,
+    "max_width_mm": 136,
+    "max_height_mm": 186,
+    "force_n": 7380,
+    "deflection_divisor": 301
+  },
+  "winner_material_counts": {
+    "6061-T6": 26188,
+    "7075-T6": 13806
+  },
+  "independently_enumerated_cases": 65536,
+  "independently_enumerated_case_ids": "all",
+  "sampled_equal_mass_alternative_optima": 7,
+  "checks": [
+    "Exact unique load/envelope/deflection-case keys",
+    "All feasible rows reproduce analytical section, bending, shear, deflection and plate results",
+    "All feasible rows meet the declared grid, yield, elastic buckling and deflection screens",
+    "Modeled primary aluminium production carbon scenarios reproduce from mass",
+    "Independent scalar enumeration reproduces checked minimum masses and 6061 baselines"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "model": "pavana-aluminium-box-beam-v1",
+  "built_at_utc": "2026-12-04T04:20:19.826234+00:00",
+  "seed": 20261203,
+  "unique_cases": 65536,
+  "feasible_optimized_cases": 39994,
+  "no_feasible_grid_choice": 25542,
+  "unique_feasible_geometries": 39992,
+  "unique_feasible_geometry_material_pairs": 39993,
+  "case_count_with_feasible_6061_baseline": 39576,
+  "case_count_lighter_than_6061_baseline": 13388,
+  "candidate_configurations_per_case": 522,
+  "material_lifecycle": "illustrative primary aluminium production, three scenarios per same result",
+  "data_license": "CC-BY-4.0",
+  "file": "structures.parquet",
+  "bytes": 5414499,
+  "sha256": "eb5b074eaf3cbea205dc9dabaee57d62485a4a271ea6f527d7fe1397fd61e2c2"
+}
